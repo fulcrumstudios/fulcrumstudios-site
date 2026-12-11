@@ -44,9 +44,13 @@ function renderProjectCard(project: ProjectItem): string {
         <a class="btn btn-primary" href="${escapeHtml(project.liveUrl)}" target="_blank" rel="noreferrer">
           ${escapeHtml(project.liveLabel)} &rarr;
         </a>
-        <a class="btn btn-secondary" href="${escapeHtml(project.repoUrl)}" target="_blank" rel="noreferrer">
+        ${
+          project.repoUrl
+            ? `<a class="btn btn-secondary" href="${escapeHtml(project.repoUrl)}" target="_blank" rel="noreferrer">
           ${escapeHtml(project.repoLabel)}
-        </a>
+        </a>`
+            : ''
+        }
       </div>
     </article>
   `;

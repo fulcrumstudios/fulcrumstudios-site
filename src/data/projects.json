@@ -47,7 +47,7 @@
     {
       "id": "aloha-lmt-studio",
       "name": "Aloha LMT Studio",
-      "badge": "Free Public Good · Open Source",
+      "badge": "Free Public Good · PWA",
       "accent": "teal",
       "summary": "100% free Hawaii Massage Therapist Licensing Exam prep combining an interactive 3D anatomy atlas, FSRS-5 spaced-repetition flashcards, PSI exam simulator, clinical triage lab, and searchable HRS Ch. 452 / HAR 16-84 statutes.",
       "highlights": [
@@ -57,8 +57,8 @@
       ],
       "liveUrl": "https://aloha.fulcrumstudios.dev",
       "liveLabel": "Launch Study Studio",
-      "repoUrl": "https://github.com/fulcrumstudios/aloha-lmt-studio",
-      "repoLabel": "GitHub Source"
+      "repoUrl": "",
+      "repoLabel": ""
     }
   ]
 }
