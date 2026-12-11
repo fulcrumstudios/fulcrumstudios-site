@@ -1,0 +1,64 @@
+{
+  "studio": {
+    "name": "Fulcrum Studios",
+    "tagline": "Small, high-leverage software — crafted to run fast, respect privacy, and stay out of your way.",
+    "domain": "https://fulcrumstudios.dev",
+    "email": "hello@fulcrumstudios.dev",
+    "githubOrg": "https://github.com/fulcrumstudios",
+    "socials": [
+      { "label": "GitHub", "href": "https://github.com/fulcrumstudios" },
+      { "label": "Bluesky", "href": "https://bsky.app/profile/fulcrumstudios.dev" },
+      { "label": "Email", "href": "mailto:hello@fulcrumstudios.dev" }
+    ]
+  },
+  "projects": [
+    {
+      "id": "satchel",
+      "name": "Satchel",
+      "badge": "Consumer Platform · Live",
+      "accent": "emerald",
+      "summary": "Turn any TV, Fire Stick, laptop, or Chromecast into a zero-install living-room game console. Play 6 built-in party & strategy games with phones as controllers, clean-room NES/GBC/N64 retro consoles, and BYO-PC streaming.",
+      "highlights": [
+        "Zero app install for guests (QR scan on iPhone & Android)",
+        "Clean-room NES, Game Boy Color & Rust/WASM N64 cores",
+        "Standalone Windows PC Host + 1080p60 Anywhere streaming"
+      ],
+      "liveUrl": "https://get.satchel.tv",
+      "liveLabel": "Visit get.satchel.tv",
+      "repoUrl": "https://github.com/fulcrumstudios/satchel",
+      "repoLabel": "Feedback & Docs"
+    },
+    {
+      "id": "pooldeck",
+      "name": "PoolDeck",
+      "badge": "Open Source · MIT",
+      "accent": "sky",
+      "summary": "100% client-side, privacy-first dashboard to visualize, live-sync, and load-balance every usage pool, rolling reset window, 12-month credit tranche, and perk in a Google AI subscription — with a Chrome extension and local MCP server.",
+      "highlights": [
+        "Zero backend, zero accounts, zero analytics",
+        "Live Antigravity CLI bridge + MV3 Chrome extension",
+        "Built-in stdio MCP server for coding agents"
+      ],
+      "liveUrl": "https://pooldeck.fulcrumstudios.dev",
+      "liveLabel": "Open PoolDeck",
+      "repoUrl": "https://github.com/fulcrumstudios/pooldeck",
+      "repoLabel": "GitHub Source"
+    },
+    {
+      "id": "aloha-lmt-studio",
+      "name": "Aloha LMT Studio",
+      "badge": "Free Public Good · Open Source",
+      "accent": "teal",
+      "summary": "100% free Hawaii Massage Therapist Licensing Exam prep combining an interactive 3D anatomy atlas, FSRS-5 spaced-repetition flashcards, PSI exam simulator, clinical triage lab, and searchable HRS Ch. 452 / HAR 16-84 statutes.",
+      "highlights": [
+        "Interactive 3D musculoskeletal, nervous & vascular atlas",
+        "FSRS-5 spaced repetition & timed PSI exam simulation",
+        "Offline-capable PWA with 100% local study progress"
+      ],
+      "liveUrl": "https://aloha.fulcrumstudios.dev",
+      "liveLabel": "Launch Study Studio",
+      "repoUrl": "https://github.com/fulcrumstudios/aloha-lmt-studio",
+      "repoLabel": "GitHub Source"
+    }
+  ]
+}
