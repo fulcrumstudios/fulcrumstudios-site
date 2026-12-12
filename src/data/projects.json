@@ -7,7 +7,7 @@
     "githubOrg": "https://github.com/fulcrumstudios",
     "socials": [
       { "label": "GitHub", "href": "https://github.com/fulcrumstudios" },
-      { "label": "Bluesky", "href": "https://bsky.app/profile/fulcrumstudios.dev" },
+      { "label": "X (@Fulcrum_Dev)", "href": "https://x.com/Fulcrum_Dev" },
       { "label": "Email", "href": "mailto:hello@fulcrumstudios.dev" }
     ]
   },
