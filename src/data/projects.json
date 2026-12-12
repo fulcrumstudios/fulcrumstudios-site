@@ -29,19 +29,19 @@
       "repoLabel": "Feedback & Docs"
     },
     {
-      "id": "pooldeck",
-      "name": "PoolDeck",
+      "id": "helm",
+      "name": "Helm",
       "badge": "Open Source · MIT",
       "accent": "sky",
-      "summary": "100% client-side, privacy-first dashboard to visualize, live-sync, and load-balance every usage pool, rolling reset window, 12-month credit tranche, and perk in a Google AI subscription — with a Chrome extension and local MCP server.",
+      "summary": "100% client-side personal AI command center (formerly PoolDeck) to steer Google AI, OpenAI Codex, and Anthropic Claude subscriptions — live usage pools, API $ Value mode, expandable project Next Moves cards, Chrome extension, and local MCP server.",
       "highlights": [
         "Zero backend, zero accounts, zero analytics",
-        "Live Antigravity CLI bridge + MV3 Chrome extension",
-        "Built-in stdio MCP server for coding agents"
+        "Live Antigravity CLI bridge + MV3 Chrome extension v2.2",
+        "Built-in 11-tool stdio MCP server & multi-lab workflow coach"
       ],
-      "liveUrl": "https://pooldeck.fulcrumstudios.dev",
-      "liveLabel": "Open PoolDeck",
-      "repoUrl": "https://github.com/fulcrumstudios/pooldeck",
+      "liveUrl": "https://helm.fulcrumstudios.dev",
+      "liveLabel": "Open Helm",
+      "repoUrl": "https://github.com/fulcrumstudios/helm",
       "repoLabel": "GitHub Source"
     },
     {

@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "fulcrumstudios-site",
+  "compatibility_date": "2026-12-11",
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    { "pattern": "fulcrumstudios.dev", "custom_domain": true },
+    { "pattern": "www.fulcrumstudios.dev", "custom_domain": true }
+  ],
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}
