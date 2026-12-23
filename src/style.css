@@ -63,8 +63,10 @@ a {
 }
 
 .brand img {
-  width: 30px;
-  height: 30px;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid rgba(110, 231, 183, 0.22);
   display: block;
 }
 
