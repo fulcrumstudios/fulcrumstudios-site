@@ -1,7 +1,20 @@
-import './style.css';
-import catalog from './data/projects.json';
+import defaultCatalog from './data/projects.json';
 
-interface ProjectItem {
+export interface SocialLink {
+  label: string;
+  href: string;
+}
+
+export interface StudioInfo {
+  name: string;
+  tagline: string;
+  domain: string;
+  email: string;
+  githubOrg: string;
+  socials: SocialLink[];
+}
+
+export interface ProjectItem {
   id: string;
   name: string;
   badge: string;
@@ -14,7 +27,12 @@ interface ProjectItem {
   repoLabel: string;
 }
 
-function escapeHtml(text: string): string {
+export interface SiteCatalog {
+  studio: StudioInfo;
+  projects: ProjectItem[];
+}
+
+export function escapeHtml(text: string): string {
   return text
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
@@ -22,7 +40,7 @@ function escapeHtml(text: string): string {
     .replace(/"/g, '&quot;');
 }
 
-function renderProjectCard(project: ProjectItem): string {
+export function renderProjectCard(project: ProjectItem): string {
   const badgeClass =
     project.accent === 'emerald'
       ? 'badge-emerald'
@@ -56,17 +74,24 @@ function renderProjectCard(project: ProjectItem): string {
   `;
 }
 
-const { studio, projects } = catalog;
-const navHtml = studio.socials
-  .map(
-    (s) =>
-      `<a href="${escapeHtml(s.href)}" ${s.href.startsWith('http') ? 'target="_blank" rel="noreferrer"' : ''}>${escapeHtml(s.label)}</a>`,
-  )
-  .join('');
+/**
+ * Renders the static homepage shell from `src/data/projects.json`.
+ * `copyrightYear` defaults to the build-time UTC year so zero runtime JS is
+ * shipped (matches LICENSE and public/privacy.html; rolls forward on rebuild).
+ */
+export function renderHomePage(
+  catalog: SiteCatalog = defaultCatalog,
+  copyrightYear: number = new Date().getUTCFullYear(),
+): string {
+  const { studio, projects } = catalog;
+  const navHtml = studio.socials
+    .map(
+      (s) =>
+        `<a href="${escapeHtml(s.href)}"${s.href.startsWith('http') ? ' target="_blank" rel="noreferrer"' : ''}>${escapeHtml(s.label)}</a>`,
+    )
+    .join('');
 
-const root = document.getElementById('app');
-if (root) {
-  root.innerHTML = `
+  return `
     <div class="shell">
       <header class="topbar">
         <a class="brand" href="/">
@@ -90,7 +115,7 @@ if (root) {
             <h2 id="projects-heading">Shipped Projects (${projects.length})</h2>
           </div>
           <div class="grid">
-            ${(projects as ProjectItem[]).map(renderProjectCard).join('')}
+            ${projects.map(renderProjectCard).join('')}
           </div>
         </section>
 
@@ -111,7 +136,7 @@ if (root) {
       </main>
 
       <footer>
-        <span>&copy; ${new Date().getFullYear()} ${escapeHtml(studio.name)}</span>
+        <span>&copy; ${copyrightYear} ${escapeHtml(studio.name)}</span>
         <div class="footer-links">
           <a href="${escapeHtml(studio.githubOrg)}" target="_blank" rel="noreferrer">GitHub</a>
           <a href="/privacy.html">Privacy</a>
