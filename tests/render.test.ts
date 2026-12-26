@@ -167,7 +167,7 @@ describe('renderHomePage', () => {
       { label: 'GitHub', href: 'https://github.com/fulcrumstudios' },
       { label: 'HTTP Mirror', href: 'http://example.com/mirror' },
       { label: 'Email', href: 'mailto:hello@fulcrumstudios.dev' },
-      { label: 'Privacy', href: '/privacy.html' },
+      { label: 'Privacy', href: '/privacy' },
     ];
 
     const html = renderHomePage(catalog, 2026);
@@ -183,7 +183,7 @@ describe('renderHomePage', () => {
       ),
     );
     assert.ok(html.includes('<a href="mailto:hello@fulcrumstudios.dev">Email</a>'));
-    assert.ok(html.includes('<a href="/privacy.html">Privacy</a>'));
+    assert.match(html, /<nav class="nav-links"[\s\S]*?<a href="\/privacy">Privacy<\/a>[\s\S]*?<\/nav>/);
   });
 
   it('escapes studio info in header, hero, nav, and footer with double-quoted attributes', () => {
@@ -249,7 +249,10 @@ describe('renderHomePage', () => {
     assert.equal((html.match(/<h1>/g) ?? []).length, 1);
     assert.equal((html.match(/<footer>/g) ?? []).length, 1);
     assert.ok(html.includes('<span>&copy; 2026 Fulcrum Studios</span>'));
+    assert.match(html, /<footer>[\s\S]*?<a href="\/privacy">Privacy<\/a>[\s\S]*?<\/footer>/);
+    assert.equal(html.includes('/privacy.html'), false);
     assert.ok(html.includes(`mailto:${defaultCatalog.studio.email}`));
     assert.equal(/<script\b/i.test(html), false);
+    assert.equal(/<style\b/i.test(html), false);
   });
 });

@@ -38,9 +38,23 @@ export function prerenderHomepagePlugin(): Plugin {
   };
 }
 
+export function privacyDevRewritePlugin(): Plugin {
+  return {
+    name: 'fulcrum-privacy-dev-rewrite',
+    configureServer(server) {
+      server.middlewares.use((req, _res, next) => {
+        if (req.url === '/privacy' || req.url?.startsWith('/privacy?')) {
+          req.url = req.url.replace('/privacy', '/privacy.html');
+        }
+        next();
+      });
+    },
+  };
+}
+
 export default defineConfig({
   base: '/',
-  plugins: [prerenderHomepagePlugin()],
+  plugins: [prerenderHomepagePlugin(), privacyDevRewritePlugin()],
   build: {
     target: 'es2022',
   },

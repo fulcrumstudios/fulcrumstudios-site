@@ -139,7 +139,7 @@ export function renderHomePage(
         <span>&copy; ${copyrightYear} ${escapeHtml(studio.name)}</span>
         <div class="footer-links">
           <a href="${escapeHtml(studio.githubOrg)}" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="/privacy.html">Privacy</a>
+          <a href="/privacy">Privacy</a>
           <a href="mailto:${escapeHtml(studio.email)}">${escapeHtml(studio.email)}</a>
         </div>
       </footer>
