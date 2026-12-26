@@ -1,7 +1,45 @@
-import { defineConfig } from 'vite';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { defineConfig, type Plugin } from 'vite';
+import { renderHomePage, type SiteCatalog } from './src/render';
+
+function prerenderHomepagePlugin(): Plugin {
+  let projectsJsonPath = '';
+  let renderTsPath = '';
+
+  return {
+    name: 'fulcrum-prerender-homepage',
+    configResolved(config) {
+      projectsJsonPath = resolve(config.root, 'src/data/projects.json');
+      renderTsPath = resolve(config.root, 'src/render.ts');
+    },
+    transformIndexHtml: {
+      order: 'pre',
+      handler(html) {
+        const placeholder = '<div id="app"></div>';
+        if (!html.includes(placeholder)) {
+          throw new Error(
+            `fulcrum-prerender-homepage: expected "${placeholder}" placeholder in index.html`,
+          );
+        }
+        const catalog = JSON.parse(readFileSync(projectsJsonPath, 'utf8')) as SiteCatalog;
+        const rendered = renderHomePage(catalog);
+        return html.replace(placeholder, () => `<div id="app">${rendered}</div>`);
+      },
+    },
+    handleHotUpdate({ file, server }) {
+      const normalized = resolve(file);
+      if (normalized === projectsJsonPath || normalized === renderTsPath) {
+        server.ws.send({ type: 'full-reload', path: '*' });
+        return [];
+      }
+    },
+  };
+}
 
 export default defineConfig({
   base: '/',
+  plugins: [prerenderHomepagePlugin()],
   build: {
     target: 'es2022',
   },
