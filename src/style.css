@@ -51,6 +51,19 @@ a {
   text-decoration: none;
 }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
 .shell {
   max-width: 1080px;
   margin: 0 auto;
@@ -153,7 +166,7 @@ a {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: 20px;
 }
 
@@ -283,17 +296,18 @@ a {
 }
 
 .principles {
+  position: relative;
   margin-top: 56px;
   padding: 28px;
   border-radius: 18px;
   border: 1px solid var(--border);
   background: var(--bg-elevated);
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   gap: 24px;
 }
 
-.principle h4 {
+.principle h3 {
   margin: 0 0 6px;
   font-size: 15px;
   font-weight: 700;

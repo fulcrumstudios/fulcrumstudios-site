@@ -119,17 +119,18 @@ export function renderHomePage(
           </div>
         </section>
 
-        <section class="principles" aria-label="Studio principles">
+        <section class="principles" aria-labelledby="principles-heading">
+          <h2 id="principles-heading" class="sr-only">How we build</h2>
           <div class="principle">
-            <h4>Privacy by Default</h4>
+            <h3>Privacy by Default</h3>
             <p>Local-first apps with zero third-party ad trackers, zero dark patterns, and clear data policies.</p>
           </div>
           <div class="principle">
-            <h4>Zero-Friction Entry</h4>
+            <h3>Zero-Friction Entry</h3>
             <p>Scan a QR code, open a browser tab, and go — no mandatory accounts just to try something useful.</p>
           </div>
           <div class="principle">
-            <h4>Built to Last</h4>
+            <h3>Built to Last</h3>
             <p>Clean open-source foundations where appropriate, automated test suites, and straightforward documentation.</p>
           </div>
         </section>
