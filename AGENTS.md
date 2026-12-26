@@ -5,6 +5,7 @@ Shared instructions for all AI coding agents (`AGENTS.md` is canonical; [`CLAUDE
 ## Repository Verification Scripts
 
 - Typecheck: `npm run typecheck`
+- Test: `npm test` (`node --test tests/*.test.ts`)
 - Build: `npm run build` (`tsc --noEmit && vite build`)
 
 ---
@@ -32,7 +33,7 @@ Triggered by saying: **"Run the Git Cleanup Protocol"**
 When triggered, execute these steps in order:
 
 1. Run `git fetch --all --prune` and list all active worktrees (`git worktree list`) and unmerged branches (`git branch -a --no-merged origin/main`) with a 1-line summary of what each contains.
-2. Check each branch for build/lint/test health using the repository's existing scripts (`npm run typecheck` and `npm run build`).
+2. Check each branch for build/lint/test health using the repository's existing scripts (`npm run typecheck`, `npm test`, and `npm run build`).
 3. Merge `origin/main` into each ready branch (`git merge origin/main`) to surface conflicts early. If a conflict is trivial (e.g., lockfiles, imports, non-overlapping additions), resolve it and re-verify; if two branches intentionally changed the same logic, pause and ask the user which behavior to keep in plain English.
 4. Squash-and-merge each approved, passing branch into `main`:
    - If `gh` is authenticated (`gh auth status`) and an `origin` remote exists, use `gh pr create` + `gh pr merge --squash --delete-branch` (or omit `--delete-branch` if a worktree currently holds the branch checked out, then delete the branch right after step 5).

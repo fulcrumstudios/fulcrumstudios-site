@@ -1,9 +1,9 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { defineConfig, type Plugin } from 'vite';
-import { renderHomePage, type SiteCatalog } from './src/render';
+import { renderHomePage, type SiteCatalog } from './src/render.ts';
 
-function prerenderHomepagePlugin(): Plugin {
+export function prerenderHomepagePlugin(): Plugin {
   let projectsJsonPath = '';
   let renderTsPath = '';
 
@@ -17,9 +17,10 @@ function prerenderHomepagePlugin(): Plugin {
       order: 'pre',
       handler(html) {
         const placeholder = '<div id="app"></div>';
-        if (!html.includes(placeholder)) {
+        const placeholderCount = html.split(placeholder).length - 1;
+        if (placeholderCount !== 1) {
           throw new Error(
-            `fulcrum-prerender-homepage: expected "${placeholder}" placeholder in index.html`,
+            `fulcrum-prerender-homepage: expected exactly 1 "${placeholder}" placeholder in index.html, found ${placeholderCount}`,
           );
         }
         const catalog = JSON.parse(readFileSync(projectsJsonPath, 'utf8')) as SiteCatalog;

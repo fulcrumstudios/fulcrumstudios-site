@@ -1,4 +1,4 @@
-import defaultCatalog from './data/projects.json';
+import defaultCatalog from './data/projects.json' with { type: 'json' };
 
 export interface SocialLink {
   label: string;
