@@ -33,10 +33,10 @@
       "name": "PoolDeck",
       "badge": "Open Source · MIT",
       "accent": "sky",
-      "summary": "100% client-side personal AI command center to steer Google AI, OpenAI Codex, and Anthropic Claude subscriptions — live usage pools, API $ Value mode, expandable project Next Moves cards, Chrome extension, and local MCP server.",
+      "summary": "100% client-side personal AI command center to steer Google AI, xAI Grok (Ultra & Grok Build), OpenAI Codex, and Anthropic Claude subscriptions — live usage pools, API $ Value mode, expandable project Next Moves cards, Chrome extension, and local MCP server.",
       "highlights": [
         "Zero backend, zero accounts, zero analytics",
-        "Live Antigravity CLI bridge + MV3 Chrome extension v2.2",
+        "Native Grok Build (~/.grok/config.toml), Antigravity CLI & MV3 Chrome extension v2.3",
         "Built-in 11-tool stdio MCP server & multi-lab workflow coach"
       ],
       "liveUrl": "https://pooldeck.fulcrumstudios.dev",
