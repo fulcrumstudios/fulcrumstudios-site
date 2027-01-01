@@ -45,6 +45,38 @@
       "repoLabel": "GitHub Source"
     },
     {
+      "id": "bloodbench",
+      "name": "BloodBench + Blood Repro",
+      "badge": "Open Source · MIT",
+      "accent": "sky",
+      "summary": "Zero-contamination multi-model AI coding benchmark (Blood vs. Rust across 25 dual tasks) and multi-version Blood compiler repro, bisect, and delta-shrinking workbench.",
+      "highlights": [
+        "130 graded evals across frontier and local models on a post-cutoff language",
+        "SHA-256 verified multi-version toolchain & isolated BIR VM sandbox",
+        "Live interactive leaderboard and hosted Blood Repro workbench"
+      ],
+      "liveUrl": "https://fulcrumstudios.github.io/bloodbench/",
+      "liveLabel": "View Leaderboard",
+      "repoUrl": "https://github.com/fulcrumstudios/bloodbench",
+      "repoLabel": "GitHub Source"
+    },
+    {
+      "id": "openlock-cli",
+      "name": "OpenLock CLI",
+      "badge": "Open Source · MIT",
+      "accent": "emerald",
+      "summary": "Evidence CI that is allowed to say KILL — zero-dependency Python 3.11+ CLI and workspace-confined stdio MCP server for statistical preflight gates, SPDX verification, preregistration locks, and tamper-evident ledgers.",
+      "highlights": [
+        "Zero runtime dependencies (Python 3.11+ stdlib only, 96 offline tests)",
+        "Exact Holm floors, rational refit-proof gap d^2 & AUROC claim ceilings",
+        "Ready for Grok Build (~/.grok/config.toml), Claude Code, Codex & CI"
+      ],
+      "liveUrl": "https://github.com/fulcrumstudios/openlock-cli/releases/latest",
+      "liveLabel": "Get v0.1.0 Release",
+      "repoUrl": "https://github.com/fulcrumstudios/openlock-cli",
+      "repoLabel": "GitHub Source"
+    },
+    {
       "id": "aloha-lmt-studio",
       "name": "Aloha LMT Studio",
       "badge": "Free Public Good · PWA",
