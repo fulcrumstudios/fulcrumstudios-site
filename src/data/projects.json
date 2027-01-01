@@ -49,7 +49,7 @@
       "name": "BloodBench + Blood Repro",
       "badge": "Open Source · MIT",
       "accent": "sky",
-      "summary": "Zero-contamination multi-model AI coding benchmark (Blood vs. Rust across 25 dual tasks) and multi-version Blood compiler repro, bisect, and delta-shrinking workbench.",
+      "summary": "Post-cutoff multi-model AI coding benchmark (Blood vs. Rust across 25 dual tasks) and multi-version Blood compiler repro, bisect, and delta-shrinking workbench.",
       "highlights": [
         "130 graded evals across frontier and local models on a post-cutoff language",
         "SHA-256 verified multi-version toolchain & isolated BIR VM sandbox",
