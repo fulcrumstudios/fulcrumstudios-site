@@ -15,18 +15,18 @@
     {
       "id": "satchel",
       "name": "Satchel",
-      "badge": "Consumer Platform · Live",
+      "badge": "Platform + MIT SDK",
       "accent": "emerald",
-      "summary": "Turn any TV, Fire Stick, laptop, or Chromecast into a zero-install living-room game console. Play 6 built-in party & strategy games with phones as controllers, clean-room NES/GBC/N64 retro consoles, and BYO-PC streaming.",
+      "summary": "Turn any TV, Fire Stick, laptop, or Chromecast into a zero-install living-room game console — plus the zero-dependency MIT-licensed satchel-bridge/v1 SDK to wire any HTML5, Canvas, or Three.js game to 1-4 QR phones and Bluetooth controllers.",
       "highlights": [
-        "Zero app install for guests (QR scan on iPhone & Android)",
-        "Clean-room NES, Game Boy Color & Rust/WASM N64 cores",
-        "Standalone Windows PC Host + 1080p60 Anywhere streaming"
+        "Zero app install for guests (QR scan on iPhone & Android) + 6 built-in party games",
+        "MIT satchel-bridge/v1 SDK (1-line HTML or 5-line JS) with Grok Build AI integration guide & local 1-4 phone sandbox",
+        "Clean-room NES/GBC/N64 retro cores & standalone Windows PC Host streaming"
       ],
       "liveUrl": "https://get.satchel.tv",
       "liveLabel": "Visit get.satchel.tv",
       "repoUrl": "https://github.com/fulcrumstudios/satchel",
-      "repoLabel": "Feedback & Docs"
+      "repoLabel": "Web-Game SDK + Docs"
     },
     {
       "id": "pooldeck",
