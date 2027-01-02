@@ -61,6 +61,22 @@
       "repoLabel": "GitHub Source"
     },
     {
+      "id": "sparekey",
+      "name": "Spare Key",
+      "badge": "Open Source · MIT",
+      "accent": "teal",
+      "summary": "Open, check, and search a Paperless-ngx document export when the server is gone. One small offline program for Windows and Linux, written in Blood.",
+      "highlights": [
+        "Checks every file against its recorded fingerprint",
+        "Searches titles, document text, notes & older versions",
+        "Only reads the backup, and makes no network requests"
+      ],
+      "liveUrl": "https://github.com/fulcrumstudios/sparekey/releases/latest",
+      "liveLabel": "Download Spare Key",
+      "repoUrl": "https://github.com/fulcrumstudios/sparekey",
+      "repoLabel": "GitHub Source"
+    },
+    {
       "id": "openlock-cli",
       "name": "OpenLock CLI",
       "badge": "Open Source · MIT",
