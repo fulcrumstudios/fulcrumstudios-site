@@ -49,15 +49,31 @@
       "name": "BloodBench + Blood Repro",
       "badge": "Open Source · MIT",
       "accent": "sky",
-      "summary": "Post-cutoff multi-model AI coding benchmark (Blood vs. Rust across 25 dual tasks) and multi-version Blood compiler repro, bisect, and delta-shrinking workbench.",
+      "summary": "Post-cutoff multi-model AI coding benchmark (Blood vs. Rust across 30 dual tasks) and multi-version Blood compiler repro, bisect, and delta-shrinking workbench.",
       "highlights": [
-        "130 graded evals across frontier and local models on a post-cutoff language",
+        "230 graded evals across 8 frontier and local models on a post-cutoff language",
         "SHA-256 verified multi-version toolchain & isolated BIR VM sandbox",
         "Live interactive leaderboard and hosted Blood Repro workbench"
       ],
       "liveUrl": "https://fulcrumstudios.github.io/bloodbench/",
       "liveLabel": "View Leaderboard",
       "repoUrl": "https://github.com/fulcrumstudios/bloodbench",
+      "repoLabel": "GitHub Source"
+    },
+    {
+      "id": "bloodstage",
+      "name": "Bloodstage",
+      "badge": "Open Source · MIT",
+      "accent": "emerald",
+      "summary": "Open, play, and convert Adobe Animate (.fla) files in your browser or as a 4 MB native desktop app — written 97.6% in Blood with zero cloud uploads.",
+      "highlights": [
+        "Plays the stage and inspects every library movie clip, graphic & bitmap",
+        "Exports Lottie JSON, SVG, PNG, TexturePacker sprite sheets & lossless FFV1 video",
+        "Runs locally in WebAssembly or as a native Windows desktop app & CLI"
+      ],
+      "liveUrl": "https://fulcrumstudios.github.io/bloodstage/",
+      "liveLabel": "Try in Browser",
+      "repoUrl": "https://github.com/fulcrumstudios/bloodstage",
       "repoLabel": "GitHub Source"
     },
     {
