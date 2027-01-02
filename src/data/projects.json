@@ -19,8 +19,8 @@
       "accent": "emerald",
       "summary": "Turn any TV, Fire Stick, laptop, or Chromecast into a zero-install living-room game console — plus the zero-dependency MIT-licensed satchel-bridge/v1 SDK to wire any HTML5, Canvas, or Three.js game to 1-4 QR phones and Bluetooth controllers.",
       "highlights": [
-        "Zero app install for guests (QR scan on iPhone & Android) + 6 built-in party games",
-        "MIT satchel-bridge/v1 SDK (1-line HTML or 5-line JS) with Grok Build AI integration guide & local 1-4 phone sandbox",
+        "Zero app install for guests (QR scan on iPhone & Android) + built-in living-room party games",
+        "MIT satchel-bridge/v1 SDK (1-line HTML or 5-line JS) with Grok Build guide & local 1-4 phone sandbox (core console private)",
         "Clean-room NES/GBC/N64 retro cores & standalone Windows PC Host streaming"
       ],
       "liveUrl": "https://get.satchel.tv",
